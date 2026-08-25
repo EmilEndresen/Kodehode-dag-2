@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100svh;
+}
+
+nav {
+    background-color: rgb(10, 9, 32);
+    height: 65px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px 10px 20px;
+}
+
+section {
+    min-height: 800px;
+    background-image: url(./images/hero-bg-.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#hero-headings {
+    max-width: 600px;
+    /* From https://css.glass */
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+#hero-button {
+    padding: 30px;
+    font-size: 25px;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: solid 1px black;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#hero-button:hover {
+    background-color: black;
+    color: white;
+}
