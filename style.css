@@ -6,6 +6,11 @@
 
 body {
     min-height: 100svh;
+    font-family: "Ubuntu", sans-serif, system-ui;
+}
+
+button {
+    font-family: "Ubuntu", sans-serif, system-ui;
 }
 
 nav {
@@ -16,7 +21,32 @@ nav {
     padding: 10px 20px 10px 20px;
 }
 
-section {
+#nav-logo {
+    color: white;
+    background-color: transparent;
+    border: none;
+    font-size: 45px;
+    cursor: pointer;
+}
+
+.nav-btn {
+    padding: 10px;
+    background-color: transparent;
+    color: white;
+    /* border: none; */
+    cursor: pointer;
+    border: solid 1px rgb(250, 246, 246);
+    border-radius: 10px;
+
+}
+
+#nav-btn-group {
+    display: flex;
+    column-gap: 20px;
+
+}
+
+#hero-section {
     min-height: 800px;
     background-image: url(./images/hero-bg-.jpg);
     background-repeat: no-repeat;
@@ -29,7 +59,9 @@ section {
 }
 
 #hero-headings {
-    max-width: 600px;
+    max-width: 700px;
+    padding: 40px;
+    text-align: center;
     /* From https://css.glass */
     background: rgba(255, 255, 255, 0.2);
     border-radius: 16px;
@@ -52,4 +84,40 @@ section {
 #hero-button:hover {
     background-color: black;
     color: white;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 50px;
+}
+
+article {
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-evenly;
+
+}
+
+figure {
+    max-width: 500px;
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+#article-text {
+    max-width: 700px;
+    padding: 20px;
+}
+
+h3 {
+    font-size: 30px;
+}
+
+p {
+    font-size: 20px;
+    margin-top: 10px;
 }
